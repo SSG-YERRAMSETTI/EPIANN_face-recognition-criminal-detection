@@ -1,0 +1,25 @@
+# ══════════════════════════════════════════════════
+#  EPIANN — Efficient Person Identification using ANNs
+#  Python 3.8 – 3.11 recommended
+# ══════════════════════════════════════════════════
+
+# ── Computer Vision ────────────────────────────────
+opencv-contrib-python>=4.2.0   # LBPH recognizer + Haar Cascade
+Pillow>=5.1.0                  # Image handling
+
+# ── Face Detection ─────────────────────────────────
+dlib>=19.18.0                  # Shape predictor + face descriptor
+face-recognition>=1.2.3        # High-level face encoding (wraps dlib)
+face-recognition-models>=0.3.0 # Pretrained dlib model weights
+mtcnn>=0.1.1                   # Deep learning face detector (optional)
+
+# ── ML / Clustering ────────────────────────────────
+numpy>=1.17.0
+scikit-learn>=0.21.0           # DBSCAN clustering in final_encoding.py
+
+# ── Audio ──────────────────────────────────────────
+pygame>=2.0.0                  # Alert sounds
+
+# ── Utilities ──────────────────────────────────────
+tqdm>=4.39.0                   # Progress bars
+imutils>=0.5.3                 # Image utility functions

@@ -1,0 +1,34 @@
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# ── Face training data (private — add your own) ────
+face_samples/*/
+dataset/
+!face_samples/.gitkeep
+
+# ── Binary model / encoding cache ──────────────────
+models/enc.picke
+
+# ── Database (contains real data) ──────────────────
+data/Osama.csv
+data/Osama1.csv
+data/friends.csv
+
+# ── Test assets ────────────────────────────────────
+test_videos.zip
+*.zip
+
+# ── OS ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
